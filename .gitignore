@@ -1,0 +1,16 @@
+# Build output (SwiftPM scratch dir and the assembled .app live here)
+build/
+.build/
+*.xcodeproj/
+xcuserdata/
+DerivedData/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Local measurement dumps
+*.log
+
+# Local notes for AI coding sessions
+CLAUDE.md
